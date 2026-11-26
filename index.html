@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#211325">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Для тебя.">
+<meta property="og:description" content="Маленькая вселенная для одной прекрасной девочки.">
+<meta property="og:image" content="https://troyanoff97.github.io/julia/og-preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Солнышко, я соскучился.">
+<title>Для тебя.</title>
+<link rel="icon" href="./petal.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./style.css">
+<script src="./film.js" defer></script>
+</head>
+<body>
+<main class="film" data-scene="0" aria-label="Маленькая вселенная для Юли">
+  <header class="masthead">
+    <div class="signature"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 27c0-8-2-12-9-18m9 13c2-5 5-8 11-11M16 18C7 17 4 11 5 5c7 0 13 4 11 13Zm0 1c0-8 5-12 12-12 1 7-4 12-12 12Z"/></svg><span>Для тебя<span class="period">.</span></span></div>
+    <button class="sound" type="button" aria-pressed="true" aria-label="Выключить звук"><span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="sound-label">Звук вкл.</span></button>
+  </header>
+
+  <div class="stage">
+    <div class="world" aria-hidden="true">
+      <div class="sky"></div>
+      <div class="landscape"></div>
+      <div class="sunlight"></div>
+      <div class="distant-flowers"></div>
+      <div class="portrait">
+        <img class="portrait-base" src="./hero-love.webp" alt="">
+        <img class="portrait-cutout" src="./hero-love-transparent.webp" alt="">
+        <img class="bouquet" src="./bouquet.webp" alt="">
+      </div>
+      <div class="fabric"></div>
+      <div class="foreground"></div>
+      <div class="shade"></div>
+      <div class="hug-left"></div><div class="hug-right"></div>
+    </div>
+    <canvas class="effects" aria-hidden="true"></canvas>
+    <div class="matte" aria-hidden="true"></div>
+    <button class="portrait-touch" type="button" aria-label="Поцеловать портрет"></button>
+    <div class="chapters">
+      <section class="chapter opening active" aria-labelledby="title-1">
+        <p class="overline"><span></span>Солнышко</p>
+        <h1 id="title-1">Юленька<span class="period">.</span></h1>
+        <p class="lead"><em class="glint">Солнышко,</em><br>я соскучился.</p>
+        <svg class="flourish" viewBox="0 0 126 19" aria-hidden="true"><path d="M2 15C29 4 91-2 123 5M53 13c20-4 41-5 59-2"/></svg>
+        <p class="note">Для одной очень хорошей девочки.</p>
+        <button class="primary" data-action="start" type="button">Иди сюда <span aria-hidden="true">♡</span></button>
+      </section>
+      <section class="chapter centered" aria-labelledby="title-2" inert aria-hidden="true">
+        <p class="overline"><span></span>В розовых облаках</p>
+        <h2 id="title-2">Пуся моя<span class="period">.</span></h2>
+        <p class="lead">Когда тебя нет рядом,<br>даже самые хорошие дни<br>немного не те.</p>
+        <p class="note">Коснись экрана, чтобы распустился цветок.</p>
+      </section>
+      <section class="chapter stars" aria-labelledby="title-3" inert aria-hidden="true">
+        <p class="overline"><span></span>Где-то среди звёзд</p>
+        <h2 id="title-3"><button class="secret-word" type="button" aria-label="Всраточка. Удержи, чтобы раскрыть секрет">Всраточка<span class="period">.</span></button></h2>
+        <p class="lead">Самая прекрасная всраточка<br>во всей наблюдаемой Вселенной.</p>
+        <p class="note secret-result" aria-live="polite"></p>
+      </section>
+      <section class="chapter centered" aria-labelledby="title-4" inert aria-hidden="true">
+        <p class="overline"><span></span>Чуть ближе</p>
+        <h2 id="title-4">Зая<span class="period">.</span></h2>
+        <p class="lead">Хочу тебя обнять.<br><em>Прямо сейчас.</em></p>
+        <button class="primary" data-action="hug" type="button">Обнять <span aria-hidden="true">♡</span></button>
+        <p class="note hug-result" aria-live="polite"></p>
+      </section>
+      <section class="chapter centered velvet" aria-labelledby="title-5" inert aria-hidden="true">
+        <p class="overline"><span></span>Между нами</p>
+        <h2 id="title-5">Писька<span class="period">.</span></h2>
+        <p class="lead delayed">Ну а как ещё я могу тебя называть?</p>
+        <p class="lead affection"><em>Моя хорошая.</em></p>
+      </section>
+      <section class="chapter finale" aria-labelledby="title-6" inert aria-hidden="true">
+        <p class="overline"><span></span>Букет для тебя</p>
+        <h2 id="title-6">Юленька,<br><em>солнышко.</em></h2>
+        <div class="before-gift">
+          <p class="lead">Очень хочется оказаться<br>рядом с тобой. Иди обниму.</p>
+          <button class="primary" data-action="gift" type="button">Забрать цветочки <span aria-hidden="true">♡</span></button>
+        </div>
+        <div class="after-gift" hidden>
+          <p class="lead">Это тебе, моя всраточка.</p>
+          <button class="primary" data-action="replay" type="button">Ещё немножко романтики</button>
+        </div>
+        <p class="note dedication">Сделано специально для тебя. Потому что соскучился.</p>
+        <div class="contacts" aria-label="Контакты Даниила">
+          <a href="https://t.me/nillks_rss">Telegram</a>
+          <a href="https://wa.me/77055837474">WhatsApp</a>
+          <a href="mailto:daniil.troyanovvv@gmail.com">Email</a>
+        </div>
+      </section>
+    </div>
+    <div class="secret-drawer">
+      <p class="longing-result" aria-live="polite"></p>
+      <button class="longing" data-action="longing" type="button"><span aria-hidden="true">✧</span> А насколько соскучился?</button>
+    </div>
+    <p class="kiss-result" aria-live="polite"></p>
+  </div>
+
+  <footer class="controls" aria-label="Управление сценами">
+    <div class="transport">
+      <button type="button" class="icon autoplay" data-action="auto" aria-label="Запустить автопоказ" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="play" d="m9 5 11 7-11 7Z"/><path class="pause" d="M9 6v12m6-12v12"/></svg></button>
+      <span class="counter" aria-hidden="true"><strong>01</strong><span></span>06</span>
+    </div>
+    <div class="petal-nav" aria-label="Выбрать сцену">
+      <button type="button" data-index="0" aria-label="Солнышко" aria-current="step"></button>
+      <button type="button" data-index="1" aria-label="Пуся"></button>
+      <button type="button" data-index="2" aria-label="Всраточка"></button>
+      <button type="button" data-index="3" aria-label="Зая"></button>
+      <button type="button" data-index="4" aria-label="Писька"></button>
+      <button type="button" data-index="5" aria-label="Я соскучился"></button>
+    </div>
+    <div class="arrows">
+      <button type="button" class="icon" data-action="prev" aria-label="Предыдущая сцена" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></button>
+      <button type="button" class="icon" data-action="next" aria-label="Следующая сцена"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+    </div>
+  </footer>
+</main>
+<audio id="score" preload="none" loop src="./love-theme.mp3"></audio>
+</body>
+</html>
